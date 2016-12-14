@@ -1,1 +1,1 @@
-Welcome to the TeamLisa wiki!
+Welcome to the Team Lisa Wiki! This Wiki contains the full technical description of the device made for Lisa Belyea at the Boston Home. We made this as part of a project for the Principles and Practices of Assistive Technology (PPAT) class in Fall 2016 at MIT.
